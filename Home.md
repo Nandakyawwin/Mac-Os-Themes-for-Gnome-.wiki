@@ -2,6 +2,7 @@
 
 <h3>Well,How to install Mac Os theme</h3>
 <p>That is so easy!At first your computer must be Linux and gnome.</p>
+<h3>If you don't have Gnome in your computer</h3>
 <h3>How to install Gnome!!</h3>
 <p>Open your terminal and type "sudo apt-get update && sudo apt-get install gnome-shell ubuntu-gnome-desktop"</p>
 <p>And then Download OS themes!!.open terminal in Download dir or folder!!</p>
