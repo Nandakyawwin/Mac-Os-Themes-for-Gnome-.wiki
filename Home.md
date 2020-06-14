@@ -8,11 +8,13 @@
 <p>
 <ol type="1">
 <h3>For Mojave-dark.tar.xz<h3>
+<li>tar xf filename.tar.xz</li>
 <li>mkdir ~/.themes</li>
 <li>mv Mojave-dark ~/.themes/</li>
 <li>type Super Key and search "tweak" app</li>
 <li>Go appearance and application and add Mojave Dark</li>
 <h3>For Mojave CT icons<h3>
+<li>tar xf filename.tar.xz</li>
 <li>mkdir ~/.icons</li>
 <li>mv Mojave-dark ~/.icons/</li>
 <li>type Super Key and search "tweak" app</li>
