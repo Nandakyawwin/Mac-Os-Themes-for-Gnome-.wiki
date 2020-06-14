@@ -13,13 +13,15 @@
 <li>mv Mojave-dark ~/.themes/</li>
 <li>type Super Key and search "tweak" app</li>
 <li>Go appearance and application and add Mojave Dark</li>
-<h3>For Mojave CT icons<h3>
+</ol>
+<ol><h3>For Mojave CT icons<h3>
 <li>tar xf filename.tar.xz</li>
 <li>mkdir ~/.icons</li>
 <li>mv Mojave-dark ~/.icons/</li>
 <li>type Super Key and search "tweak" app</li>
 <li>Go appearance and icons and add Mojave CT icons</li>
-<h3>For Mojave Causor Set<h3>
+</ol>
+<ol><h3>For Mojave Causor Set<h3>
 <li>unzip -qq macOS\ Cursor\ Set.zip</li>
 <li> mv macOS\ Cursor\ Set ~/.icons/</li>
 <li>type Super Key and search "tweak" app</li>
